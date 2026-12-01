@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English File 10B | Five continents in a day</title>
+<style>
+:root{--teal:#086f72;--teal2:#dcefee;--coral:#ef6c5b;--cream:#fbf6ed;--ink:#203038;--muted:#607077;--white:#fff;--line:#d6dfdd}
+*{box-sizing:border-box}body{margin:0;font:18px/1.5 Arial,sans-serif;color:var(--ink);background:var(--cream)}
+header{background:linear-gradient(135deg,#075f63,#0a8588);color:#fff;padding:28px 20px}.top{max-width:1000px;margin:auto}h1{font-size:clamp(30px,5vw,48px);margin:0 0 6px}.lead{margin:0;max-width:700px}.wrap{max-width:1000px;margin:auto;padding:20px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.tab{border:2px solid var(--teal);background:#fff;color:var(--teal);padding:11px 16px;border-radius:999px;font-weight:700;cursor:pointer}.tab.active{background:var(--teal);color:#fff}.panel{display:none}.panel.active{display:block}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin:14px 0;box-shadow:0 7px 22px #143b4212}h2{color:var(--teal);font-size:30px;margin:0 0 6px}h3{margin:0 0 12px}.instruction{color:var(--muted);margin:0 0 20px}.prompt{background:var(--teal2);border-left:7px solid var(--teal);padding:20px;border-radius:12px;font-size:clamp(22px,4vw,32px);font-weight:700;min-height:84px;display:flex;align-items:center}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 18px;cursor:pointer;background:var(--teal);color:#fff}button.secondary{background:var(--coral)}button.ghost{background:#edf4f3;color:var(--teal)}button:focus,.tab:focus{outline:4px solid #f4c968;outline-offset:2px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.choice{background:#fff;border:2px solid var(--line);color:var(--ink);min-height:72px}.choice:hover,.choice.selected{border-color:var(--coral);background:#fff1ee}.feedback{margin-top:16px;padding:14px;border-radius:10px;background:#fff3ce;min-height:56px}.formula{font-size:clamp(22px,4vw,30px);text-align:center;background:var(--teal2);padding:16px;border-radius:12px;color:var(--teal);font-weight:700}.word-bank{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.chip{padding:9px 12px;border-radius:999px;background:#edf4f3;border:1px solid #bad6d3}.sentence{font-size:26px;padding:18px;border:2px dashed var(--teal);border-radius:12px;min-height:72px}.progress{font-size:15px;color:var(--muted);margin-bottom:10px}.teacher{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}details summary{cursor:pointer;color:var(--teal);font-weight:700}.step-nav{display:flex;justify-content:space-between;margin-top:18px}.small{font-size:15px;color:var(--muted)}@media(max-width:650px){.grid{grid-template-columns:1fr}.wrap{padding:12px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="small" style="color:#dff7f5">ENGLISH FILE ELEMENTARY • 10B</div><h1>Five continents in a day</h1><p class="lead">City holidays, conversation and <b>be going to</b>. Follow the lesson from left to right.</p></div></header>
+<main class="wrap">
+<nav aria-label="Lesson sections">
+<button class="tab active" data-panel="warm">1 Warm-up</button><button class="tab" data-panel="vocab">2 Travel Story Cubes</button><button class="tab" data-panel="grammar">3 Grammar</button><button class="tab" data-panel="speak">4 Speaking</button>
+</nav>
+<section id="warm" class="panel active">
+<div class="card"><div class="progress">STEP 1 OF 4 • 5-8 minutes</div><h2>Where would you like to go?</h2><p class="instruction">Choose one destination. Answer the question and add a reason.</p><div id="destination" class="prompt">I’d like to go to Rome because I like old buildings.</div><div class="controls"><button onclick="destination()">New destination</button><button class="secondary" onclick="reason()">Give me a reason</button></div><div class="word-bank"><span class="chip">I’d like to go to…</span><span class="chip">because I like…</span><span class="chip">I prefer…</span><span class="chip">My ideal holiday is…</span></div><details class="teacher"><summary>Teacher note</summary><p>Model one answer first. Then ask: <i>When? Who with? How long?</i> Give the student time to think.</p></details></div>
+<div class="step-nav"><span></span><button onclick="go('vocab')">Next: Vocabulary →</button></div></section>
+<section id="vocab" class="panel">
+<div class="card"><div class="progress">STEP 2 OF 4 • 10-15 minutes</div><h2>Travel Story Cubes</h2><p class="instruction">Roll three travel cubes. Name the pictures, answer one personal question, and use all three ideas in your holiday plan.</p>
+<div id="cubeGrid" class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr))"></div>
+<div class="controls"><button onclick="rollCubes()">🎲 Roll the cubes</button><button class="secondary" onclick="showCubeHelp()">Show speaking help</button></div>
+<div id="cubeHelp" class="feedback" aria-live="polite"><b>1.</b> What can you see? &nbsp; <b>2.</b> Do you like these things on holiday? Why?</div>
+<div class="word-bank"><span class="chip">I can see…</span><span class="chip">I like / don’t like… because…</span><span class="chip">I’m going to…</span></div>
+<div class="feedback"><b>Mini-story:</b> Make three connected sentences. Example: <i>I’m going to travel by train. Then I’m going to visit a museum. Finally, I’m going to take photos.</i></div>
+<details class="teacher"><summary>Teacher note</summary><p>First elicit the words. Then ask one personal follow-up question. Finally, the student uses all three cubes with <i>be going to</i>. Re-roll if a combination is too difficult.</p></details></div>
+<div class="step-nav"><button class="ghost" onclick="go('warm')">← Back</button><button onclick="go('grammar')">Next: Grammar →</button></div></section>
+<section id="grammar" class="panel">
+<div class="card"><div class="progress">STEP 3 OF 4 • 15-20 minutes</div><h2>Build a future plan</h2><p class="instruction">Remember the word order. Then correct or complete the sentence.</p><div class="formula">subject + am / is / are + going to + verb</div><div id="grammarPrompt" class="prompt" style="margin-top:18px">I • visit a museum • tomorrow</div><div id="grammarAnswer" class="sentence" style="margin-top:14px">Say the complete sentence aloud.</div><div class="controls"><button onclick="showAnswer()">Show answer</button><button class="secondary" onclick="nextGrammar()">Next sentence</button></div><div class="word-bank"><span class="chip">I am</span><span class="chip">he / she is</span><span class="chip">we / you / they are</span><span class="chip">going to + base verb</span></div><details class="teacher"><summary>Teacher note</summary><p>Listen mainly for the form of <i>be</i> and the base verb. Correct after the student finishes the sentence.</p></details></div>
+<div class="step-nav"><button class="ghost" onclick="go('vocab')">← Back</button><button onclick="go('speak')">Next: Speaking →</button></div></section>
+<section id="speak" class="panel">
+<div class="card"><div class="progress">STEP 4 OF 4 • 15-20 minutes</div><h2>Plan a city break</h2><p class="instruction">Answer the questions in order. At the end, speak for one minute without stopping.</p><div id="question" class="prompt">Where are you going to go?</div><div class="controls"><button onclick="nextQuestion()">Next question</button><button class="secondary" onclick="restartQuestions()">Start again</button></div><div class="word-bank"><span class="chip">First…</span><span class="chip">Then…</span><span class="chip">After that…</span><span class="chip">Finally…</span></div><div class="feedback"><b>Final challenge:</b> Say 5 sentences about your trip. Use at least 3 holiday activities and 2 future time expressions.</div><details class="teacher"><summary>Teacher note</summary><p>Do not interrupt the final minute. Note two successful phrases and one correction. Finish with: <i>This weekend, I’m going to…</i></p></details></div>
+<div class="step-nav"><button class="ghost" onclick="go('grammar')">← Back</button><button onclick="go('warm')">Restart lesson ↻</button></div></section>
+</main>
+<script>
+const activities=['stay in a hotel','visit a museum','go sightseeing','take photos','travel by train','walk around the city','have coffee in a café','buy souvenirs'];
+const destinations=['Rome','London','Paris','Sydney','Cape Town','Tokyo','New York','Prague'];
+const reasons=['I like history.','I love big cities.','I want to try the food.','I like museums.','I want to see the famous sights.','I prefer warm weather.'];
+const grammar=[['I • visit a museum • tomorrow','I am going to visit a museum tomorrow.'],['She • not fly • next week','She isn’t going to fly next week.'],['We • stay in a small hotel • this weekend','We are going to stay in a small hotel this weekend.'],['you • take photos • in Rome','Are you going to take photos in Rome?'],['Where • they • go • this summer','Where are they going to go this summer?']];
+const questions=['Where are you going to go?','When are you going to go?','Who are you going to go with?','How are you going to travel?','Where are you going to stay?','What are you going to see?','What are you going to do?','What are you going to eat or drink?'];
+let gi=0,qi=0;
+function go(id){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.panel===id));window.scrollTo({top:150,behavior:'smooth'})}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>go(b.dataset.panel)));
+function destination(){let d=destinations[Math.floor(Math.random()*destinations.length)];document.getElementById('destination').textContent=`I’d like to go to ${d} because…`}
+function reason(){document.getElementById('destination').textContent+=` ${reasons[Math.floor(Math.random()*reasons.length)]}`}
+const cubeItems=[['🏨','stay in a hotel'],['🏛️','visit a museum'],['🚌','go sightseeing'],['📷','take photos'],['🚆','travel by train'],['🚶','walk around the city'],['☕','have coffee in a café'],['🛍️','buy souvenirs'],['✈️','travel by plane'],['🍽️','try local food'],['🌳','relax in a park'],['🗺️','use a city map']];
+let currentCubes=[];
+function rollCubes(){currentCubes=[...cubeItems].sort(()=>Math.random()-.5).slice(0,3);const grid=document.getElementById('cubeGrid');grid.innerHTML='';currentCubes.forEach(([icon,label],i)=>{const d=document.createElement('div');d.className='choice';d.style.cssText='display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;text-align:center;background:#fff';d.innerHTML=`<span style="font-size:52px;line-height:1">${icon}</span><b style="margin-top:10px">${label}</b>`;grid.appendChild(d)});document.getElementById('cubeHelp').innerHTML='<b>1.</b> What can you see? &nbsp; <b>2.</b> Do you like these things on holiday? Why?'}
+function showCubeHelp(){if(!currentCubes.length)rollCubes();document.getElementById('cubeHelp').innerHTML=`<b>Say:</b> I can see ${currentCubes.map(x=>x[1]).join(', ')}.<br><b>Then plan:</b> I’m going to ${currentCubes[0][1]}. Then I’m going to ${currentCubes[1][1]}. Finally, I’m going to ${currentCubes[2][1]}.`}
+rollCubes();
+function showAnswer(){document.getElementById('grammarAnswer').textContent=grammar[gi][1]}
+function nextGrammar(){gi=(gi+1)%grammar.length;document.getElementById('grammarPrompt').textContent=grammar[gi][0];document.getElementById('grammarAnswer').textContent='Say the complete sentence aloud.'}
+function nextQuestion(){qi=(qi+1)%questions.length;document.getElementById('question').textContent=questions[qi]}
+function restartQuestions(){qi=0;document.getElementById('question').textContent=questions[0]}
+</script>
+</body></html>
